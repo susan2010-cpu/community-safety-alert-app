@@ -1,0 +1,68 @@
+/* Home Page Styling */
+
+.hero {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.hero h1 {
+    font-size: 2.2rem;
+    font-weight: 700;
+}
+
+.hero p {
+    margin-top: 10px;
+    font-size: 1.1rem;
+    opacity: 0.8;
+}
+
+.hero-buttons {
+    margin-top: 20px;
+}
+
+.hero-buttons .btn {
+   background: var(--accent);
+    padding: 12px 20px;
+    border-radius: 8px;
+    color: #fff;
+    margin-right: 10px;
+    display: inline-block;
+}
+
+.btn.outline {
+    background: transparent;
+    border: 2px solid var(--accent);
+    color: var(--accent);
+}
+
+.features {
+    margin-top: 60px;
+    text-align: center;
+}
+
+.feature-grid {
+    margin-top: 25px;
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+}
+
+.feature-card {
+    background: var(--card-bg);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+}
+
+.auth-links {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.auth-links a {
+    display: block;
+    margin: 8px 0;
+    color: var(--accent);
+    font-weight: 600;
+}
+

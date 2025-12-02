@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sign up</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<nav><a href="index.html">Home</a><a href="report.html">Report</a><a href="map.html">Live Map</a></nav>
+<main class="container auth-box">
+  <h1>Sign up</h1>
+  <form id="signupForm">
+    <label>Email<input id="signupEmail" type="email" required></label>
+    <label>Password<input id="signupPassword" type="password" required></label>
+    <button type="submit">Sign up</button>
+  </form>
+  <p><a href="login.html">Login</a></p>
+</main>
+<script type="module">
+  import { signupUser } from './js/app.js';
+  document.getElementById('signupForm').addEventListener('submit', async (e)=>{
+    e.preventDefault();
+    try{
+      const email = document.getElementById('signupEmail').value;
+      const password = document.getElementById('signupPassword').value;
+      await signupUser(email,password);
+      window.location.href='index.html';
+    }catch(err){
+      alert('Signup failed: '+err.message);
+    }
+  });
+</script>
+</body>
+</html>

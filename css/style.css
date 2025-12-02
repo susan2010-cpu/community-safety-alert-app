@@ -1,0 +1,193 @@
+/* ===========================
+   GLOBAL PAGE STYLES
+=========================== */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f2f2f2;
+}
+
+body.dark {
+    background: #1a1a1a;
+    color: white;
+}
+
+/* ===========================
+   NAVIGATION BAR
+=========================== */
+nav {
+    background: #222;
+    color: white;
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 15px;
+    font-size: 16px;
+}
+
+nav a.active {
+    font-weight: bold;
+    border-bottom: 2px solid white;
+}
+
+.logout-btn {
+    background: red;
+    padding: 6px 12px;
+    border: none;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+header {
+    align-items: center;
+    padding: 20px;
+    background: var(--card);
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Logo styling */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.logo img {
+    width: 35px;
+    height: 35px;
+}
+
+/* Dark Mode Toggle */
+.theme-toggle {
+    padding: 10px 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    background: #007bff;
+    color: #fff;
+    border: none;
+    font-size: 14px;
+}
+
+/* ===========================
+   MAIN CONTAINER
+=========================== */
+.container {
+    padding: 20px;
+}
+
+.card {
+    background: var(--card);
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+/* ===========================
+   REPORT BUTTONS & COLORS
+=========================== */
+.hazard-btn {
+    width: 100%;
+    padding: 15px;
+    background: crimson;
+    color: white;
+    border: none;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.psychology-row {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.color-box {
+    flex: 1;
+    height: 60px;
+    border-radius: 10px;
+}
+
+/* ===========================
+   MAP STYLING
+=========================== */
+#map {
+    width: 100%;
+    height: 450px;   /* REQUIRED for Leaflet */
+    border-radius: 12px;
+    margin-top: 15px;
+    border: 2px solid #444;
+}
+
+/* ===========================
+   TOP NAV IN AUTH PAGES
+=========================== */
+.top-nav {
+    display: flex;
+    gap: 20px;
+    margin-left: auto;
+}
+
+.top-nav a {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.top-nav a:hover {
+    text-decoration: underline;
+}
+
+/* ===========================
+   LOGIN / SIGNUP BOXES
+=========================== */
+.auth-box {
+    max-width: 380px;
+    margin: 40px auto;
+    padding: 20px;
+    background: var(--card, #fff);
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.auth-box input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 12px;
+    background: #007bff;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.login-btn:hover {
+    opacity: 0.9;
+}
+
+.switch-text {
+    text-align: center;
+    margin-top: 15px;
+}

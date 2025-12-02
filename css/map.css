@@ -1,0 +1,24 @@
+/* MAP PAGE STYLING */
+
+#map {
+  height: 70vh;
+  border-radius: 12px;
+  margin-top: 20px;
+  background: var(--card);
+}
+
+.feed {
+  margin-top: 20px;
+  background: var(--card);
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.feed-item {
+  padding: 10px;
+  border-bottom: 1px solid var(--text-light);
+}
+
+.feed-item:last-child {
+  border-bottom: none;
+}

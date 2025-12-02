@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hazard Tracker - Home</title>
+
+    <!-- Main Theme CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Page-Specific CSS -->
+    <link rel="stylesheet" href="css/home.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="assets/logo.png" alt="logo">
+            Hazard Tracker
+        </div>
+        <button class="theme-toggle" onclick="toggleTheme()">Toggle Theme</button>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <h1>Welcome to Hazard Tracker</h1>
+            <p>Report hazards, view real-time danger zones, and help keep your community safe.</p>
+
+            <div class="hero-buttons">
+                <a href="map.html" class="btn">View Live Map</a>
+                <a href="report.html" class="btn outline">Report a Hazard</a>
+            </div>
+        </section>
+
+        <section class="features">
+            <h2>What You Can Do</h2>
+
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h3>📍 Live Map</h3>
+                    <p>See real-time flood, fire, power outage, and other hazards in your area.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>⚠️ Report Hazards</h3>
+                    <p>Share hazard information with location, description, and optional photo.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>🔔 Instant Updates</h3>
+                    <p>New reports appear instantly for all users — stay alert.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="auth-links">
+            <a href="signup.html" class="link">Create an Account</a>
+            <a href="login.html" class="link">Login</a>
+        </section>
+
+    </main>
+
+    <script>
+        function toggleTheme() {
+            document.body.classList.toggle("dark");
+        }
+    </script>
+
+</body>
+</html>
+
